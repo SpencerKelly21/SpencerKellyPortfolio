@@ -343,6 +343,67 @@
     <div class="sheet-tag">02</div>
     <h2>Projects</h2>
 
+<!-- Project 1 -->
+    <div class="proj-row">
+      <div class="row-head">
+        <div>
+          <h3>Desktop 4-DoF Manipulator &amp; MuJoCo Digital Twin</h3>
+          <div class="sub">Individual Project // November 2026 – Present (In Progress)</div>
+        </div>
+        <div class="expand-hint"><span class="hint-expand">tap to expand</span><span class="hint-collapse">tap to collapse</span></div>
+      </div>
+      <div class="tags">
+        <span class="tag">Onshape</span>
+        <span class="tag">MuJoCo</span>
+        <span class="tag">CAN Bus</span>
+        <span class="tag">Closed-Loop Steppers</span>
+        <span class="tag">Kinematics &amp; Dynamics</span>
+      </div>
+      <div class="detail">
+        <div class="detail-inner">
+          <div class="media-grid">
+            <div class="media-slot">
+              <video data-src="arm_v8_showcase_1080p.mp4#t=0.1" controls playsinline preload="metadata"></video>
+              <div class="media-caption">MuJoCo true-contact pick-and-place simulation (200 g payload, synchronized J1 pinion &amp; 4-bar gripper)</div>
+            </div>
+          </div>
+
+          <div class="detail-body">
+            <div class="narrative">
+              <p>Designing and building a 3D-printed 4-DoF robotic arm and parallel 4-bar gripper in Onshape, driven by closed-loop steppers over a CAN bus. Before ordering parts, I validated the design with DH kinematics, static load analysis, and a contact-based MuJoCo simulation using CAD-derived inertias and motor torque limits.</p>
+              <p><strong>In progress:</strong> MKS SERVO42 CAN modules and hardware are currently on order. Next phases cover PETG fabrication, CAN bus bring-up, closed-loop PID tuning, and sim-to-real validation. See the drawing set for full specs and torque margins.</p>
+            </div>
+
+            <div>
+              <div class="spec-list">
+                <div><span>Architecture</span><span>4-DoF + 4-Bar Gripper</span></div>
+                <div><span>Design Payload</span><span>200 g</span></div>
+                <div><span>Reach / Max Height</span><span>381 mm / 545 mm</span></div>
+                <div><span>Reductions (J1–J4)</span><span>3:1 / 10:1 / 4:1 / 1.5:1</span></div>
+                <div><span>Static Torque Margin</span><span>1.7× (J2) / 2.0× (J3)</span></div>
+                <div><span>Actuation &amp; Bus</span><span>MKS SERVO42 (CAN 500k)</span></div>
+                <div><span>Status</span><span>Sim Validated / Ordering HW</span></div>
+              </div>
+              <div style="margin-top:14px;">
+                <a href="arm_v8_drawing_set.pdf" target="_blank" rel="noopener noreferrer" class="repo-link">Drawing Set PDF &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="media-grid">
+            <div class="media-slot">
+              <img src="arm_v8_fig1_ga.png" alt="Desktop 4-DoF manipulator general arrangement and specifications" loading="lazy" decoding="async" style="cursor:zoom-in;" data-lightbox="General Arrangement &amp; Specifications (Rev v8)" tabindex="0" role="button">
+              <div class="media-caption">General arrangement &amp; specifications (Fig. 1)</div>
+            </div>
+            <div class="media-slot">
+              <img src="arm_v8_fig4_fbd.png" alt="Worst-case static free-body diagram and joint torque margins" loading="lazy" decoding="async" style="cursor:zoom-in;" data-lightbox="Worst-Case Static Free-Body Diagram &amp; Margins (Fig. 4)" tabindex="0" role="button">
+              <div class="media-caption">Static FBD &amp; torque margins @ 200 g (Fig. 4)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
     <!-- Project 2 -->
     <div class="proj-row">
       <div class="row-head">
@@ -623,24 +684,20 @@
   <section id="skills">
     <div class="sheet-tag">04</div>
     <h2>Skills</h2>
-    <div class="skill-cols">
+   <div class="skill-cols">
       <div>
         <h4>Coding</h4>
         <ul><li>MATLAB</li><li>C++</li><li>ACSPL+</li><li>Python</li><li>Java</li><li>HTML</li></ul>
       </div>
       <div>
         <h4>Software</h4>
-        <ul><li>SolidWorks</li><li>Fusion 360</li><li>Onshape</li><li>Simulink</li><li>COMSOL</li><li>OpenSim</li><li>OpenCV</li><li>TOPS</li><li>Processing</li><li>MuJoCo</li></ul>
+        <ul><li>SolidWorks</li><li>Fusion 360</li><li>Onshape</li><li>MuJoCo</li><li>KiCad</li><li>Simulink</li><li>COMSOL</li><li>OpenSim</li><li>OpenCV</li><li>TOPS</li><li>Processing</li></ul>
       </div>
       <div>
         <h4>Hardware</h4>
-        <ul><li>Soldering</li><li>Circuitry</li><li>Microcontrollers</li><li>Optical Sensors</li><li>MIG Welding</li><li>Plasma Cutting</li><li>CNC Machining</li></ul>
+        <ul><li>CAN Bus</li><li>Closed-Loop Steppers</li><li>Microcontrollers</li><li>3D Printing</li><li>Circuitry</li><li>Soldering</li><li>Optical Sensors</li><li>CNC Machining</li><li>MIG Welding</li><li>Plasma Cutting</li></ul>
       </div>
     </div>
-  </section>
-
-</div>
-
 <div id="lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Enlarged image">
   <img id="lightbox-img" alt="">
   <div id="lightbox-caption" class="lightbox-caption"></div>
